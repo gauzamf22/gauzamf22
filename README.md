@@ -85,3 +85,24 @@
 
 ###
 
+### Activity & Telemetry
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gauzamf22&theme=github_dark&utcOffset=7" />
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gauzamf22&theme=default&utcOffset=7" />
+<img alt="Commit distribution by hour (UTC+7)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gauzamf22&theme=github_dark&utcOffset=7" width="49%" />
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gauzamf22&theme=github_dark" />
+<source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gauzamf22&theme=default" />
+<img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gauzamf22&theme=github_dark" width="49%" />
+</picture>
+</p>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gauzamf22/gauzamf22/output/pacman-contribution-graph-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gauzamf22/gauzamf22/output/pacman-contribution-graph.svg" />
+<img alt="Contribution graph" src="https://raw.githubusercontent.com/gauzamf22/gauzamf22/output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
