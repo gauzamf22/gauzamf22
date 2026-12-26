@@ -1,4 +1,3 @@
-![Muhammad Gauza](img/Github.png)
 ## Muhammad Gauza Faliha
 **CS Student @UGM | Lead @ GDGoC UGM | Data and IT Product Management Enthusiast**
 
